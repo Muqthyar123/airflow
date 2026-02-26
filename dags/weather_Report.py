@@ -6,7 +6,7 @@ import csv
 import os
 
 # Replace with your OpenWeatherMap API key
-API_KEY = "0ee925514cdbfbb7e67f693987f13509"
+API_KEY = "API_KEY_PASTE"
 CITY = "Guntur"
 BASE_URL = "http://api.openweathermap.org/data/2.5/weather"
 
