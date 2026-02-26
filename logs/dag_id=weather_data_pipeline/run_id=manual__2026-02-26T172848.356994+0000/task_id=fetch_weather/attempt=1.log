@@ -1,0 +1,12 @@
+{"timestamp":"2026-02-26T17:28:53.515461Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-02-26T17:28:53.519330Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/weather_Report.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-02-26T17:28:53.550898Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/weather_Report.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2026-02-26T17:28:53.597890Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-02-26T17:28:53.599756Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-02-26T17:28:53.601608Z","level":"info","event":"Current task name:fetch_weather","logger":"task.stdout"}
+{"timestamp":"2026-02-26T17:28:53.602747Z","level":"info","event":"Dag name:weather_data_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-02-26T17:28:53.718694Z","level":"info","event":"Weather data saved to CSV successfully!","logger":"task.stdout"}
+{"timestamp":"2026-02-26T17:28:53.720034Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-02-26T17:28:53.754184Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-02-26T17:28:53.754870Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-02-26T17:28:53.755711Z","level":"info","event":"Task operator:<Task(PythonOperator): fetch_weather>","logger":"task.stdout"}

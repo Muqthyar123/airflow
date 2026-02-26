@@ -1,0 +1,14 @@
+{"timestamp":"2026-02-25T12:00:35.067108Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-02-25T12:00:35.070659Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/first_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-02-25T12:00:35.117753Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/first_dag.py","lineno":4,"logger":"py.warnings"}
+{"timestamp":"2026-02-25T12:00:35.118000Z","level":"warning","event":"The `airflow.operators.empty.EmptyOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.empty.EmptyOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/first_dag.py","lineno":5,"logger":"py.warnings"}
+{"timestamp":"2026-02-25T12:00:35.118107Z","level":"warning","event":"The `airflow.utils.timezone.datetime` attribute is deprecated. Please use `'airflow.sdk.timezone.datetime'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/first_dag.py","lineno":27,"logger":"py.warnings"}
+{"timestamp":"2026-02-25T12:00:35.206812Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-02-25T12:00:35.208110Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-02-25T12:00:35.209013Z","level":"info","event":"Current task name:say_hello_task","logger":"task.stdout"}
+{"timestamp":"2026-02-25T12:00:35.210423Z","level":"info","event":"Dag name:hello_world","logger":"task.stdout"}
+{"timestamp":"2026-02-25T12:00:35.211824Z","level":"info","event":"Hello, World!","logger":"task.stdout"}
+{"timestamp":"2026-02-25T12:00:35.211834Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-02-25T12:00:35.256520Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-02-25T12:00:35.257358Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-02-25T12:00:35.258591Z","level":"info","event":"Task operator:<Task(PythonOperator): say_hello_task>","logger":"task.stdout"}
